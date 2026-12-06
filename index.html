@@ -5553,13 +5553,13 @@ if (ST.magLimit && !ST.bortle) ST.bortle = 5;
 const save = APP.save = () => LS.set('ce_settings', ST);
 
 APP.CITIES = [
-  ['Buenos Aires', -34.6037, -58.3816, 25], ['Córdoba', -31.4201, -64.1888, 390], ['Rosario', -32.9442, -60.6505, 25],
+  ['Zapala', -38.8999, -70.0544, 1010], ['Buenos Aires', -34.6037, -58.3816, 25], ['Córdoba', -31.4201, -64.1888, 390], ['Rosario', -32.9442, -60.6505, 25],
   ['Mendoza', -32.8895, -68.8458, 750], ['San Martín de los Andes', -40.1579, -71.3534, 640], ['San Carlos de Bariloche', -41.1335, -71.3103, 770],
   ['Neuquén', -38.9516, -68.0591, 270], ['Salta', -24.7821, -65.4232, 1150], ['Ushuaia', -54.8019, -68.303, 20],
   ['El Leoncito (San Juan)', -31.7986, -69.2956, 2550], ['Esquel', -42.9115, -71.3195, 570], ['Montevideo', -34.9011, -56.1645, 40],
   ['Santiago de Chile', -33.4489, -70.6693, 570], ['Ciudad de México', 19.4326, -99.1332, 2240], ['Madrid', 40.4168, -3.7038, 660]
 ];
-APP.LOC = ST.loc || { name: 'Buenos Aires', lat: -34.6037, lon: -58.3816, h: 25 };
+APP.LOC = ST.loc || { name: 'Zapala', lat: -38.8999, lon: -70.0544, h: 1010 };
 APP.OBS = C.observer(APP.LOC);
 C._lat = APP.LOC.lat;
 
